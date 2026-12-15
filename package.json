@@ -155,7 +155,7 @@
     "transliteration": "^2.7.0",
     "unicode-segmenter": "^0.17.3",
     "winston": "^3.11.0",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
